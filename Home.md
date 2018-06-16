@@ -14,5 +14,12 @@ What it is not:
 
 Sound good?  Let's get started!
 - Linux users: Clone the repo &amp; install dependencies and you're good to go!
-- Mac users: Should be the same deal as Linux, but I am in the process of attempting to test Resgen in a virtual environment, as I do not own any Apple hardware (if something behaves unexpectedly, please [let me know!](https://notabug.org/angela/resgen/issues))
+- Mac users: [First-time install instructions](https://notabug.org/angela/resgen/wiki/Mac-Install)
 - Windows users: [First-time install instructions](https://notabug.org/angela/resgen/wiki/Windows-Install)
+
+Resgen was tested and confirmed functional on the following operating systems:
+- Debian/GNU Linux 9.4 64-bit
+- Windows 10 64-bit
+- Mac OS Sierra 10.2 64-bit
+
+If you're running these versions or later, Resgen is will work on your device.
