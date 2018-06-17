@@ -1,4 +1,4 @@
-# Installation Instructions for Windows
+# Installation Instructions for MacOS
 A detailed set of instructions for *first-time* installs, with dependencies needed for Resgen's operation, along with explanations of why we need them.
 First-time installation is the only time you'll have to put any effort into using Resgen!
 
@@ -17,6 +17,7 @@ Then:
 brew doctor
 ```
 * Git makes it easy to obtain the codebase and keep your installation up-to-date (if you want new features of Resgen)
+
 ```bash
 brew install git
 ```
@@ -49,7 +50,7 @@ bundler install
 ```
 
 ### Easy dependency installs
-These programs can be installed to your the default location the installer wants to go to.  Make sure you add them to Applications, when prompted.
+These programs can be installed to the default location the installer wants to send them to.  Make sure you add them to Applications, when prompted.
 
 * A non-ESR version of [Firefox](https://www.mozilla.org/en-US/firefox/new/) - utilized by the scraper to save the job postings
 * [LibreOffice](https://www.libreoffice.org/) - The free software version of MS Office; this is where our resume templates will be handled and kept
@@ -62,3 +63,5 @@ Anytime you want to launch Resgen, simply run:
 ruby resgen
 ```
 from **inside** the Resgen directory.
+
+Hit a snag during install?  Check the [Install help](https://notabug.org/angela/resgen/wiki/install-help) wiki for solutions

@@ -40,7 +40,7 @@ bundler install
 ```
 
 ### Easy dependency installs
-These programs can be installed to your the default location the installer wants to go to.
+These programs can be installed to the default location the installer wants to send them to.
 
 * A non-ESR version of [Firefox](https://www.mozilla.org/en-US/firefox/new/) - utilized by the scraper to save the job postings
 * [LibreOffice](https://www.libreoffice.org/) - The free software version of MS Office; this is where our resume templates will be handled and kept
