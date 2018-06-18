@@ -6,7 +6,7 @@ If you want your skills list to be static (same for every resume), then edit you
 
 If you want to be prompted to enter new skills during the resume creation process, follow the instructions below.
 
-![Custom Fields Demo](images/custom-fields.gif)
+![Custom Fields Demo](https://github.com/angela-d/resgen/wiki/images/custom-fields.gif)
 To add custom variables, head to [classes/controller.rb](https://notabug.org/angela/resgen/src/master/classes/controller.rb)
 
 This line:
