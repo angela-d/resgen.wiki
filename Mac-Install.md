@@ -40,13 +40,13 @@ git clone https://notabug.org/angela/resgen.git && cd resgen
 ```
 * Assuming this is the first time you're running a Ruby application, install bundler to easily install Ruby Gems:
 ```bash
-gem install bundler
+sudo gem install bundler
 ```
 
 
 * Install the Ruby Gems:
 ```bash
-bundler install
+sudo bundler install
 ```
 
 ### Easy dependency installs
