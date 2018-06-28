@@ -32,6 +32,17 @@ Anywhere that uses ATS.. if you upload a heavily-formatted resume and you find y
 This isn't fool-proof -- sometimes, even the most basic unformatted resume will be eaten by an Applicant Tracking System; the best you can do is pay attention to where your content goes anytime you encounter an ATS.  If you start seeing a *pattern* of displaced information, pull back on some of the formatting.
 
 ***
+> What is the privacy policy for Resgen?  Where does my data go?
+
+Resgen is a local application, meaning everything is stored on *your computer*, it is *not* a cloud app and nothing siphons your data to the mothership.
+
+There is no usage tracking or statistics embedded anywhere (feel free to review the source code), I don't care about stuff like that because it's just cool that people use Resgen.  I can gauge usage based on the number of repository clones and feedback I receive from users of the program, that's good enough to me!
+
+It was not released with the intent to make money or collect data, but rather to make peoples' lives a little easier (which is the point of FOSS/Free &amp; Open Source Software).
+
+The only time Resgen speaks to the outside world is when the Firefox-based Gecko driver is triggered by the scraper to retain a copy of the job posting; but it *doesn't send that data to anyone*, that data comes back to you and is placed the directory that's set in your config.yml file and then it shuts down until the next time you want to use it.
+
+***
 
 > Can I create a .doc or .docx resume with Resgen?
 
