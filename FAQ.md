@@ -36,7 +36,7 @@ This isn't fool-proof -- sometimes, even the most basic unformatted resume will 
 
 Resgen is a local application, meaning everything is stored on *your computer*, it is *not* a cloud app and nothing siphons your data to the mothership.
 
-There is no usage tracking or statistics embedded anywhere (feel free to review the source code), I don't care about stuff like that because it's just cool that people use Resgen.  I can gauge usage based on the number of repository clones and feedback I receive from users of the program, that's good enough to me!
+There is no usage tracking or statistics embedded anywhere (feel free to review the source code), I don't care about stuff like that because it's just cool that people use Resgen.  I can gauge usage based on the number of repository clones and feedback I receive from users of the program, that's good enough for me.
 
 It was not released with the intent to make money or collect data, but rather to make peoples' lives a little easier (which is the point of FOSS/Free &amp; Open Source Software).
 
