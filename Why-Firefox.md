@@ -16,5 +16,17 @@ Steps (Debian users / folks using ESR *only*; everyone else can ignore this sect
 - Symlink it: `ln -s /opt/firefox-nightly/firefox /usr/bin/firefox`
 - `ls -l | grep firefox` to confirm; good to go!
 
+***
+**Note** that when ESR updates, it will overwrite the `/usr/bin/firefox` symlink for Nightly once again; until ESR supports headless browsing, run the following:
 
+- Backup the original symlink (just in case)
+```bash
+mv /usr/bin/firefox /usr/bin/firefox.orig
+```
+
+- Fresh symlink of the Nightly install to the `/usr/bin/firefox` target:
+```bash
+ln -s /opt/firefox-nightly/firefox /usr/bin/firefox
+```
+***
 You don't actually have to use it for anything, other than letting Resgen use it as a dependency.  This requirement is due to change as soon as ESR adds the headless feature.
