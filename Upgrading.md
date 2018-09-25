@@ -1,4 +1,6 @@
-# Upgrading from a Previous Version of Resgen
+# Upgrading Resgen from versions Prior to v1.2.0
+
+*You **do not** need to run upgrade.rb if you are on version 1.2.0 or greater.  Simply run `git pull` after backing up your resgen directory and you're good to go.*
 
 Upgrading Resgen is easy, but you'll want to make a backup of your **applied** directory and **config.yml** file, *just in case*.
 
