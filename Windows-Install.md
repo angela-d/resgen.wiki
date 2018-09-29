@@ -28,21 +28,11 @@ Tip: type `dir` if you want to see everything on your desktop, from the terminal
 ```bash
 git clone https://notabug.org/angela/resgen.git && cd resgen
 ```
-* Since this is the first time you're running a Ruby application, install bundler to easily install Ruby Gems:
-```bash
-gem install bundler
-```
 
-
-* Install the Ruby Gems:
-```bash
-bundler install
-```
-
-### Easy dependency installs
+### Easy application dependency installs
 These programs can be installed to the default location the installer wants to send them to.
 
-* A non-ESR version of [Firefox](https://www.mozilla.org/en-US/firefox/new/) - utilized by the scraper to save the job postings
+* [Firefox](https://www.mozilla.org/en-US/firefox/new/) - utilized by the scraper to save the job postings
 * [LibreOffice](https://www.libreoffice.org/) - The free software version of MS Office; this is where our resume templates will be handled and kept
 
 
@@ -53,3 +43,5 @@ Anytime you want to launch Resgen, simply run:
 ruby resgen
 ```
 from **inside** the Resgen directory.
+
+Your resumes are saved to `resgen/finished_resume` unless you specified a custom location in config.yml

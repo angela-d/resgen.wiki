@@ -38,21 +38,18 @@ If it's anything below 2.4.x, you'll want to either run any pending updates on y
 ```bash
 git clone https://notabug.org/angela/resgen.git && cd resgen
 ```
-* Assuming this is the first time you're running a Ruby application, install bundler to easily install Ruby Gems:
-```bash
-sudo gem install bundler
-```
+
+### sudo warning
+During the automated dependency install, you may encounter a bundler warning, like so:
+![bundler warning](images/mac-warning.png)
+
+Aside from using RVM, there isn't a way around this; as the component files install themselves to elevated directories that standard user accounts cannot write to.  In my tests, Resgen was able to utilize everything installed, despite the notice.
 
 
-* Install the Ruby Gems:
-```bash
-sudo bundler install
-```
-
-### Easy dependency installs
+### Easy application dependency installs
 These programs can be installed to the default location the installer wants to send them to.  Make sure you add them to Applications, when prompted.
 
-* A non-ESR version of [Firefox](https://www.mozilla.org/en-US/firefox/new/) - utilized by the scraper to save the job postings
+* [Firefox](https://www.mozilla.org/en-US/firefox/new/) - utilized by the scraper to save the job postings
 * [LibreOffice](https://www.libreoffice.org/) - The free software version of MS Office; this is where our resume templates will be handled and kept
 
 
@@ -63,5 +60,7 @@ Anytime you want to launch Resgen, simply run:
 ruby resgen
 ```
 from **inside** the Resgen directory.
+
+Your resumes are saved to `resgen/finished_resume` unless you specified a custom location in config.yml
 
 Hit a snag during install?  Check the [Install help](https://notabug.org/angela/resgen/wiki/install-help) wiki for solutions
