@@ -62,6 +62,7 @@ To reset your installation:
 # auto-generated values by resgen - delete everything below to reset your installation:
 ```
 - Delete `Gemfile.lock`
+- Comment out all dependencies from `Gemfile` (restore after bundle clean is ran)
 - In your terminal, in the `resgen` directory, run: `bundle clean` (*read the warning!*)
 
 Still having issues?  Please [open an issue](../../resgen/issues)
