@@ -52,4 +52,16 @@ xcode-select --install
 gem install nokogiri
 ```
 ***
-Still having issues?  Please [open an issue](https://notabug.org/angela/resgen/issues)
+
+## Clean Slate
+To reset your installation:
+- Remomove the `applied/` folder
+- Remove the `finished_resume/` folder
+- Open `config.yml` and remove the entire block (including):
+```text
+# auto-generated values by resgen - delete everything below to reset your installation:
+```
+- Delete `Gemfile.lock`
+- In your terminal, in the `resgen` directory, run: `bundle clean` (*read the warning!*)
+
+Still having issues?  Please [open an issue](../../../resgen/issues)
