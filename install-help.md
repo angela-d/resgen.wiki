@@ -64,4 +64,4 @@ To reset your installation:
 - Delete `Gemfile.lock`
 - In your terminal, in the `resgen` directory, run: `bundle clean` (*read the warning!*)
 
-Still having issues?  Please [open an issue](../../../resgen/issues)
+Still having issues?  Please [open an issue](../../resgen/issues)
